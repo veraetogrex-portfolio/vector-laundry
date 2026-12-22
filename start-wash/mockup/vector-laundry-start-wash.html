@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>T91 VECTOR Laundry — Machines, My wash, Receipts: start a wash</title>
+<link rel="stylesheet" href="_shared/nocturne.css">
+<link rel="stylesheet" href="../style.css">
+<style>
+  /* the whole laundry app from ../, in Nocturne type */
+  #stage{background:#120E0C}
+  #stage .lf{position:absolute;left:0;top:0}
+  body.autoplay #stage :focus-visible{outline:none}
+  body.autoplay #li-cursor{transition:none}
+  #li-cursor svg{transform:scale(1.5);transform-origin:4px 3px}
+  #li-cursor.down svg{transform:scale(1.3)}
+  .li-ripple{display:none}
+</style>
+</head>
+<body>
+<div id="stage" data-title="T91 VECTOR Laundry" data-url="veraetogrex-portfolio.github.io/vector-laundry/start-wash">
+<section class="lf" aria-label="VECTOR Laundry · Linden Laundry" data-live data-cfg='{"views": {"machines": 1, "mywash": 1, "receipts": 1}, "seconds": 1620, "end": "14:29", "start": "14:02", "tile": {"ready": "Yours \u00b7 ready", "run": "Yours \u00b7 {t}"}, "tcap": {"ready": "Ends <b>14:29</b> if started now", "run": "Ends <b>14:29</b> \u00b7 door locked"}}'><img class="lf-bg" src="../assets/laundromat.jpg" alt="" draggable="false"><div class="lf-tint"></div>
+<div class="lf-shell">
+<aside class="lf-side">
+<div class="lf-brand"><span class="lf-logo"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"></rect><circle cx="12" cy="13.5" r="4.6"></circle><path d="M7.5 6.5h2"></path></svg></span><span><b>LINDEN</b><i>Laundry</i></span></div>
+<nav class="lf-nav" aria-label="Sections">
+<a class="lf-nav-b" href="#machines" data-nav="machines" aria-current="page"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"></rect><circle cx="12" cy="13.5" r="4.6"></circle><path d="M7.5 6.5h2M14.5 6.5h2"></path></svg><span>Machines</span><em>2 free</em></a>
+<a class="lf-nav-b" href="#mywash" data-nav="mywash"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg><span>My wash</span><em data-navmeta></em></a>
+<a class="lf-nav-b" href="#receipts" data-nav="receipts"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12v17l-3-1.8-3 1.8-3-1.8-3 1.8z"></path><path d="M9 8.5h6M9 12h6M9 15.5h3"></path></svg><span>Receipts</span><em></em></a>
+</nav>
+<div class="lf-side-sec">
+<p class="lf-side-h">Account</p>
+<span class="lf-wallet"><span class="lf-quick" style="padding:0;height:auto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="18" height="13" rx="3"></rect><path d="M16 12.5h2.5M3 9.5h18"></path></svg><span>Wallet</span></span><b>$12.50</b></span>
+<span class="lf-wallet"><span class="lf-quick" style="padding:0;height:auto"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.4L12 16l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z"></path></svg><span>Free wash</span></span><b>7/10</b></span>
+</div>
+<div class="lf-side-foot">
+<span class="lf-quick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M9.6 9.4a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.1-2.4 3.7M12 17v.3"></path></svg><span>Support</span></span>
+<span class="lf-quick"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"></path></svg><span>Settings</span></span>
+</div>
+</aside>
+<main class="lf-main">
+<header class="lf-top">
+<span class="lf-place"><span class="lf-place-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-6.5-6-6.5-11a6.5 6.5 0 0 1 13 0c0 5-6.5 11-6.5 11z"></path><circle cx="12" cy="10" r="2.3"></circle></svg></span><span><b>Linden Laundry</b><i>214 Elm Street · open 06–23</i></span></span>
+<span class="lf-chip is-free" data-chip="free"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"></rect><circle cx="12" cy="13.5" r="4.6"></circle><path d="M7.5 6.5h2M14.5 6.5h2"></path></svg><b>2</b> free in row B</span>
+<span class="lf-chip is-run" data-chip="run"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg><b>Washer 04</b> · ends 14:29</span>
+<span class="lf-search"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-4-4"></path></svg><span>Search machines</span></span>
+<span class="lf-time">Tue, Dec 22 · 14:02</span>
+<button class="lf-bell" aria-label="Notifications"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"></path></svg><i></i></button>
+<span class="lf-me"><img class="lf-ava" src="../assets/nora.jpg" alt="Nora Lind" draggable="false"><span><b>Nora Lind</b><i>Member · 7 washes</i></span></span>
+</header>
+<div class="lf-view">
+<div class="lf-machines" data-view="machines" data-state="ready">
+<article class="lf-card lf-strip">
+<span class="lf-strip-h"><h2>Washers</h2><p>Row B · 5 machines</p></span>
+<ul class="lf-tiles"><li class="lf-tile is-busy"><span class="lf-door is-busy"></span><span><b>02</b><small>Washing · 8 min</small></span></li><li class="lf-tile is-free"><span class="lf-door"></span><span><b>03</b><small>Free</small></span></li><li class="lf-tile is-mine" data-mine><span class="lf-door"></span><span><b>04</b><small data-tile04>Yours · ready</small></span></li><li class="lf-tile is-busy"><span class="lf-door is-busy"></span><span><b>05</b><small>Washing · 19 min</small></span></li><li class="lf-tile is-free"><span class="lf-door"></span><span><b>06</b><small>Free</small></span></li></ul>
+</article>
+<div class="lf-side-col">
+<article class="lf-card lf-program">
+<header class="lf-card-h"><span><h2>Quick wash</h2><p>30°C · 1000 rpm · up to 9 kg</p></span><span class="lf-pill is-paid">27 min</span></header>
+<ul class="lf-steps"><li><span>Wash</span><b>14 min</b></li><li class="is-add"><span>Rinse · 2×</span><b>8 min</b></li><li><span>Spin</span><b>5 min</b></li></ul>
+</article>
+<article class="lf-card lf-paid">
+<header class="lf-card-h"><span><h2>Session paid</h2><p>Washer 04 · Quick wash + Extra rinse</p></span><svg class="lf-ok" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg></header>
+<p class="lf-big"><b class="lf-num">$5.00</b><small>14:01</small></p>
+<p class="lf-meta">Card •• 4821 · receipt in Receipts</p>
+<span class="lf-link"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3.5h12v17l-3-1.8-3 1.8-3-1.8-3 1.8z"></path><path d="M9 8.5h6M9 12h6M9 15.5h3"></path></svg>View receipt</span>
+</article>
+</div>
+<div class="lf-hero">
+<figure class="lf-photo" data-photo>
+<img src="../assets/washer.jpg" alt="Washer 04, front view" draggable="false" style="left:-170px;top:-70px;width:800px"><div class="lf-drum" data-drum style="left:96.9px;top:75.9px;width:275.3px;height:275.3px;background-image:url(../assets/washer.jpg);background-size:800px auto;background-position:-266.9px -145.9px;--spin:0deg"></div><div class="lf-glass" style="left:96.9px;top:75.9px;width:275.3px;height:275.3px"></div>
+<span class="lf-num-tag"><i>Washer</i><b>04</b></span>
+<span class="lf-lock" data-lock style="left:371px;top:41px" title="Door lock"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"></rect><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"></path></svg></span>
+<span class="lf-photo-cap"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 14.5V5a2 2 0 0 1 4 0v9.5a4 4 0 1 1-4 0z"></path></svg>Front load · 9 kg · row B</span>
+</figure>
+<article class="lf-card lf-panel" data-panel>
+<div class="lf-panel-h"><span><i>Washer</i><b>04</b></span><span class="lf-pill is-ready" data-mpill>Ready to start</span></div>
+<p class="lf-panel-sub">Front load · 9 kg · your machine</p>
+<div class="lf-timer"><p data-tlabel>Program time</p><b class="lf-num" data-timer>27:00</b><small data-tcap>Ends <b>14:29</b> if started now</small></div>
+<p class="lf-prog"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg>Quick wash · 30° · Extra rinse</p>
+<p class="lf-paidrow"><svg class="lf-ok" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"></path></svg><b>Paid $5.00</b> · 14:01</p>
+<div class="lf-running" data-running hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2.5"></rect><path d="M8.5 10.5V8a3.5 3.5 0 0 1 7 0v2.5"></path></svg><span><b>Washing · door locked</b><i>Started 14:02 · by Nora</i></span></div>
+<button class="lf-start" data-start><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"></path></svg>Start wash</button>
+</article>
+</div>
+<div class="lf-row">
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Hours</h2><p>Open today 06:00–23:00</p></span><span class="lf-pill is-paid">Quiet now</span></header>
+<div class="lf-busy"><i style="--h:0.20"></i><i style="--h:0.30"></i><i style="--h:0.50"></i><i style="--h:0.60"></i><i style="--h:0.50"></i><i style="--h:0.40"></i><i style="--h:0.30"></i><i style="--h:0.30"></i><i class="is-now" style="--h:0.40"></i><i style="--h:0.60"></i><i style="--h:0.80"></i><i style="--h:0.90"></i><i style="--h:1.00"></i><i style="--h:0.90"></i><i style="--h:0.70"></i><i style="--h:0.50"></i><i style="--h:0.30"></i><i style="--h:0.20"></i></div>
+<div class="lf-busy-x"><span>06</span><span>10</span><span>14</span><span>18</span><span>23</span></div>
+</article>
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Dryers</h2><p>Row C · 25 min · $2.25</p></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"></rect><circle cx="12" cy="13.5" r="4.6"></circle><path d="M10 12c1 .8 3 .8 4 0M10 15c1 .8 3 .8 4 0"></path></svg></header>
+<ul class="lf-dry"><li><b>D1</b><small>Free</small></li><li><b>D2</b><small>Free</small></li><li class="is-busy"><b>D3</b><small>12 min</small></li><li><b>D4</b><small>Free</small></li></ul>
+<p class="lf-note">Wash ends 14:29 · D1 is next to Washer 04</p>
+</article>
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Today</h2><p>Your activity</p></span></header>
+<ol class="lf-ev"><li class="is-ok lf-ev-new"><time>14:02</time><span><b>Wash started</b><small>Washer 04 · Quick wash</small></span></li>
+<li><time>14:01</time><span><b>Session paid</b><small>Washer 04 · $5.00</small></span></li>
+<li class="lf-ev-old"><time>14:00</time><span><b>Machine picked</b><small>Washer 04 · row B</small></span></li>
+</ol>
+</article>
+</div>
+
+</div>
+<div class="lf-mywash" data-view="mywash" data-state="phases">
+<article class="lf-card lf-session">
+<div class="lf-session-h"><span class="lf-thumb" style="width:58px;height:58px;background-image:url(../assets/washer.jpg);background-size:132.1px auto;background-position:-37.8px -17.8px" aria-hidden="true"></span><span><h2>Washer 04</h2><p>Quick wash + Extra rinse · started 14:02</p></span><span class="lf-pill is-run">Washing</span></div>
+<div class="lf-left"><span><b class="lf-num" data-left>26:48</b><i>left</i></span>
+<span class="lf-stat"><i>Started</i><b>14:02</b></span><span class="lf-stat"><i>Ends</i><b>14:29</b></span><span class="lf-stat"><i>Phase</i><b>Wash</b></span></div>
+<div class="lf-cycle">
+<div class="lf-cycle-h"><h3>Cycle · 27 min</h3><span class="lf-seg" role="group" aria-label="Scale"><button class="lf-seg-b" aria-pressed="true" data-scale="phases">Phases</button><button class="lf-seg-b" data-scale="finish">Finish time</button></span></div>
+<div class="lf-track" data-track data-scale-now="phases"><span class="lf-ready" data-ready><i>Ready at</i><b>14:29</b></span><div class="lf-bar"><span class="lf-ph is-now" style="--w:14;--p:7%"><span>Wash</span><small>14 min</small></span><span class="lf-ph" style="--w:8"><span>Rinse</span><small>8 min</small></span><span class="lf-ph" style="--w:5"><span>Spin</span><small>5 min</small></span></div><div class="lf-durs" data-durs><span style="--w:14">Now · 14 min</span><span style="--w:8">8 min</span><span style="--w:5">5 min</span></div><div class="lf-ticks" data-ticks><span class="is-edge" style="--d:0ms;left:0.00%">14:02</span><span style="--d:24ms;left:29.63%">14:10</span><span style="--d:44ms;left:51.85%">14:16</span><span style="--d:60ms;left:66.67%">14:20</span><span style="--d:72ms;left:81.48%">14:24</span><span class="is-edge" style="--d:80ms;left:100.00%">14:29</span></div></div>
+</div>
+</article>
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Program</h2><p>Quick wash · 27 min</p></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg></header>
+<dl class="lf-facts">
+<div><dt>Temperature</dt><dd>30°C</dd></div>
+<div><dt>Spin</dt><dd><span class="lf-mono">1000</span> rpm</dd></div>
+<div><dt>Extra rinse</dt><dd>On · +$0.50</dd></div>
+<div><dt>Detergent</dt><dd>Included</dd></div>
+<div><dt>Load</dt><dd>up to 9 kg</dd></div>
+<div><dt>Door</dt><dd>Locked</dd></div>
+</dl>
+</article>
+<div class="lf-mw-row">
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Alerts</h2><p>To your phone</p></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"></path></svg></header>
+<ul class="lf-toggles">
+<li><span>5 min before the end<small>at 14:24</small></span><i class="lf-sw is-on"></i></li>
+<li><span>When it is ready<small>at 14:29</small></span><i class="lf-sw is-on"></i></li>
+<li><span>If the machine stops<small>door, water, power</small></span><i class="lf-sw is-on"></i></li>
+<li><span>Dryer is free<small>Row C</small></span><i class="lf-sw"></i></li>
+</ul>
+</article>
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Activity</h2><p>This session</p></span></header>
+<ol class="lf-ev">
+<li class="is-ok"><time>14:02</time><span><b>Wash started</b><small>Washer 04 · door locked</small></span></li>
+<li><time>14:01</time><span><b>Paid $5.00</b><small>Card •• 4821</small></span></li>
+<li><time>14:00</time><span><b>Machine picked</b><small>Washer 04 · row B</small></span></li>
+<li><time>Dec 19</time><span><b>Dryer D2</b><small>40 min · $2.25</small></span></li>
+</ol>
+</article>
+</div>
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Next: dryer</h2><p>Row C · 25 min · $2.25</p></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"></rect><circle cx="12" cy="13.5" r="4.6"></circle><path d="M10 12c1 .8 3 .8 4 0M10 15c1 .8 3 .8 4 0"></path></svg></header>
+<ul class="lf-dry"><li><b>D1</b><small>Free</small></li><li><b>D2</b><small>Free</small></li><li class="is-busy"><b>D3</b><small>12 min</small></li><li><b>D4</b><small>Free</small></li></ul>
+<p class="lf-note">D1 stands next to Washer 04</p>
+<div class="lf-ghost-row"><button class="lf-ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="3"></rect><circle cx="12" cy="13.5" r="4.6"></circle><path d="M10 12c1 .8 3 .8 4 0M10 15c1 .8 3 .8 4 0"></path></svg>Hold D1 at 14:29</button></div>
+</article>
+
+</div>
+<div class="lf-receipts" data-view="receipts" data-state="closed">
+<article class="lf-card lf-rlist">
+<header class="lf-card-h"><span><h2>Receipts</h2><p>December 2026</p></span></header>
+<ul class="lf-rows"><li><button class="lf-rrow" aria-pressed="true"><time>Dec 22<br>14:01</time><span><b>Washer 04</b><small>Quick wash + rinse</small></span><em>$5.00</em></button></li><li><button class="lf-rrow"><time>Dec 19<br>18:40</time><span><b>Dryer D2</b><small>40 min</small></span><em>$2.25</em></button></li><li><button class="lf-rrow"><time>Dec 19<br>18:02</time><span><b>Washer 06</b><small>Normal</small></span><em>$4.50</em></button></li><li><button class="lf-rrow"><time>Dec 15<br>09:12</time><span><b>Washer 03</b><small>Quick wash + rinse</small></span><em>$5.00</em></button></li><li><button class="lf-rrow"><time>Dec 12<br>20:31</time><span><b>Dryer D1</b><small>50 min</small></span><em>$3.00</em></button></li><li><button class="lf-rrow"><time>Dec 08<br>10:05</time><span><b>Washer 02</b><small>Bedding</small></span><em>$6.50</em></button></li></ul>
+<p class="lf-rsum"><span>6 payments</span><b>$26.25</b></p>
+</article>
+<article class="lf-card lf-receipt" data-receipt>
+<div class="lf-band"><div style="background-image:url(../assets/washer.jpg);background-size:560px auto;background-position:-43.2px -94.4px"></div><span class="lf-num-tag"><i>Washer</i><b>04</b></span><span class="lf-pill is-run">Washing · ends 14:29</span></div>
+<div class="lf-rbody">
+<div class="lf-rtitle"><span class="lf-thumb" style="width:52px;height:52px;background-image:url(../assets/washer.jpg);background-size:118.5px auto;background-position:-33.9px -16.0px" aria-hidden="true"></span><span><h2>Washer 04 · Quick wash</h2><p>Tue, Dec 22 · paid 14:01</p></span></div>
+<dl class="lf-facts">
+<div><dt>Session</dt><dd><span class="lf-mono">14:02–14:29</span></dd></div>
+<div><dt>Program</dt><dd>Quick wash · 27 min</dd></div>
+<div><dt>Payment</dt><dd>Card •• 4821</dd></div>
+</dl>
+<button class="lf-details" aria-expanded="false" data-details><span>Price details</span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+
+<div class="lf-fold" data-fold><ul class="lf-lines" data-lines><li><span>Quick wash</span><b>$4.50</b></li><li><span>Extra rinse</span><b>$0.50</b></li></ul></div>
+<div class="lf-total"><span>Paid</span><b data-paid>$5.00</b></div>
+<div class="lf-rbtns"><button class="lf-ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 20h14"></path></svg>Download PDF</button><button class="lf-ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2.5"></rect><path d="m4 7 8 6 8-6"></path></svg>Email</button></div>
+</div>
+</article>
+<div class="lf-stack">
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Quick wash</h2><p>Your usual program</p></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M12 7.5V12l3 2"></path></svg></header>
+<dl class="lf-facts">
+<div><dt>Time</dt><dd>27 min</dd></div>
+<div><dt>Temperature</dt><dd>30°C</dd></div>
+<div><dt>Extra rinse</dt><dd>+$0.50</dd></div>
+</dl>
+</article>
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Free wash</h2><p>Every 10th wash</p></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 4 2.4 5 5.4.6-4 3.7 1.1 5.4L12 16l-4.9 2.7 1.1-5.4-4-3.7 5.4-.6z"></path></svg></header>
+<div class="lf-dots"><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i class="is-on"></i><i></i><i></i><i></i></div>
+<p class="lf-meta">7 of 10 · 3 washes to go</p>
+</article>
+<article class="lf-card">
+<header class="lf-card-h"><span><h2>Support</h2><p>Staff on site 08–20</p></span><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M9.6 9.4a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.1-2.4 3.7M12 17v.3"></path></svg></header>
+<p class="lf-meta">Something wrong with Washer 04? We refund a failed cycle to your wallet.</p>
+<div class="lf-ghost-row"><button class="lf-ghost"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"></circle><path d="M9.6 9.4a2.5 2.5 0 0 1 4.8.9c0 1.7-2.4 2.1-2.4 3.7M12 17v.3"></path></svg>Report a problem</button></div>
+</article>
+</div>
+
+</div>
+</div>
+</main>
+</div>
+</section>
+</div>
+<script src="_shared/stage.js"></script>
+<script src="../script.js"></script>
+<script>
+// T91 VECTOR Laundry — the demo of the reel stage (T91LaundryStart.html), on the brief's cut sheet:
+// Machines: Start wash 88 (the lock, the drum turn, Washing and 27:00 by 120), My wash 229 (nav click 222), Finish time 300 (Ready at 14:29 by 324),
+// Receipts 406 (nav click 399), Price details 476 (the lines and Paid $5.00 by 500), Machines 590 (nav click 583) — the demo resets silently on that cut;
+// the hand is out by 618, frames 618–635 equal frame 0. A click lands 70 ms before its frame. Camera keys live in _reels/T91/reel.json.
+const app = document.querySelector('.lf').lf;
+const at = (sel, dx = 0, dy = 0) => { const r = Stage.rect(document.querySelector(sel)); return [r.cx + dx, r.cy + dy]; };
+const OUT_IN = [1478, 560];   // the hand comes in from the right edge: frame 0 and the loop have no cursor in view
+const F = f => Math.round(f * 1000 / 60);
+Stage.init({
+  reset: () => app.reset(),
+  cursorStart: OUT_IN,
+  async demo(s) {
+    const t0 = performance.now() + (s.autoplay ? 35 : 0);   // the reel runner shoots frame 0 40 ms after the demo starts: count frames from frame 0
+    const left = f => Math.max(16, F(f) - (performance.now() - t0));
+    const to = async (target, f1, arc = .05) => s.move(typeof target === 'string' ? at(target) : target, Math.max(60, left(f1)), { arc });
+    const click = async (target, f, arc = .06) => { await to(target, f - 4.2, arc); await s.click(null, { hold: 70 }); };
+    s.cursor.set(...OUT_IN);
+    await s.until(t0, F(53));
+    // Machines: Washer 04, one button
+    await click(at('[data-start]', 40, 6), 88, .06);                   // frame 88: the lock lights, the drum turns, Washing 27:00
+    await to(at('[data-running]', 120, 44), 114, .03);                  // off the row at once: Washing · door locked reads by 120
+    await to(at('[data-running]', 140, 30), 196, .03);
+    await click('[data-nav="mywash"]', 222, .05);                      // frame 222: My wash — the whole screen at 229
+    // My wash: when the wash ends
+    await to(at('[data-scale="finish"]', 0, 20), 286, .05);
+    await click(at('[data-scale="finish"]', 6, 4), 300, .02);          // frame 300: the hours come in under the bar, Ready at 14:29
+    await to(at('[data-scale="finish"]', 70, -40), 322, .03);          // up and right of the switch, clear of Ready at and the hours
+    await to(at('[data-scale="finish"]', 80, -48), 378, .03);
+    await click('[data-nav="receipts"]', 399, .05);                    // frame 399: Receipts — the whole section at 406
+    // Receipts: what the 5 dollars were for
+    await to(at('[data-details]', 60, 10), 462, .05);
+    await click(at('[data-details]', 70, 4), 476, .02);                // frame 476: Quick wash $4.50 and Extra rinse $0.50 fold open
+    await to(at('[data-details]', 260, -14), 496, .03);                // out past the card edge, over the chevron: the amounts and Paid stay clear
+    await to(at('[data-details]', 270, -20), 560, .03);
+    await click('[data-nav="machines"]', 583, .05);                    // frame 583: Machines — the cut resets the demo to frame 0
+    app.reset();
+    await to(OUT_IN, 615, .04);                                        // out before the loop
+    s.cursor.hide();
+    await s.until(t0, F(618));
+    s.cursor.set(...OUT_IN);
+    await s.until(t0, F(636));
+  },
+});
+</script>
+</body>
+</html>
